@@ -40,5 +40,5 @@ Then I got a my Solenoids in the mail and after some hard trouble shooting with 
 My next steps are:
 - Remodel the key pads
 - make an enclosure
-- get the Solenoids so more the keys
+- get the Solenoids to move the keys
 - put it all together.

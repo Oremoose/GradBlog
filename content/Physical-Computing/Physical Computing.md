@@ -21,3 +21,6 @@ All computing is physical. We work with computational systems by taking action w
 - [[Phys Comp Week 8 - Midterm Reflection|Week 8 Midterm Reflection]]
 - [[Phys Comp Week 9|Week 9]]
 - [[Phys Comp Week 10|Week 10]]
+-  [[Phys Comp Week 11|Week 11]]
+- [[Phys Comp Week 12|Week 12]]
+- [[Phys Comp Week 13 |Week 13]]
