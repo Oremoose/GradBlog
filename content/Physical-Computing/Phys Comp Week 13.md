@@ -19,6 +19,8 @@ After the play test  from the notes that I got I made adjustments.
 
 I added the resistors to my board and I made a mini version with LEDs on the end of the board to test my switches and code without needing the solenoid board.
 
+![[IMG_6135.png|300]]
+
 I also, with some help from Googles search AI, made a simple button sketch that just connects one switch to one solenoid. 
 
 I have remodeled the keyboard keys to fit right onto the solenoid as well as adapted a holder for the solenoids to fit into the key switch holder. As Suggested by each of the teachers of each of the sections.
